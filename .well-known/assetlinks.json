@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.seekingodyssee.heimtakt.debug",
+      "sha256_cert_fingerprints": ["2C:31:64:22:56:F8:8F:DC:9F:B4:AB:DD:9C:8C:63:EE:35:76:43:BA:2F:CF:5C:E2:79:41:1D:DB:41:A1:DD:3A"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.seekingodyssee.heimtakt",
+      "sha256_cert_fingerprints": []
+    }
+  }
+]
