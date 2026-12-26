@@ -12,7 +12,11 @@
     "target": {
       "namespace": "android_app",
       "package_name": "com.seekingodyssee.heimtakt",
-      "sha256_cert_fingerprints": []
+      "sha256_cert_fingerprints": [
+        "64:EE:26:CD:51:18:49:90:D0:E2:66:8A:60:87:1D:0A:9B:1E:F0:EA:6F:79:3E:FC:D0:10:06:1F:70:BA:72:41",
+        "29:89:57:D7:2A:A9:C9:27:1A:4B:0D:00:C8:CA:A1:EB:B8:B5:EE:45:54:93:1E:9E:D8:33:6A:EE:B3:B8:C9:9F",
+        "0A:DB:7E:B8:9F:35:28:B0:B2:22:DD:35:38:6C:DD:D3:0F:55:81:E3:57:BC:7A:EA:B5:FC:97:5D:3A:86:CE:FA"
+      ]
     }
   }
 ]
