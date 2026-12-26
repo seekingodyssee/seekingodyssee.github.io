@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a3f3c">
+<title data-de="Einladung zu Heimtakt" data-en="Invitation to Heimtakt">Einladung zu Heimtakt</title>
+<link rel="icon" href="./heimtakt-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./site.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="stage">
+    <div class="brand"><img src="./heimtakt-icon.svg" width="44" height="44" alt=""><span class="wordmark">Heimtakt</span></div>
+    <h1 data-de="Du bist eingeladen" data-en="You're invited">Du bist eingeladen</h1>
+    <p id="lede" class="lede" data-de="Jemand aus deiner Familie möchte Kalender und Aufgaben mit dir in Heimtakt teilen. Die Einladung gilt 24&nbsp;Stunden." data-en="Someone in your family wants to share calendar and chores with you in Heimtakt. The invitation is valid for 24&nbsp;hours.">Jemand aus deiner Familie möchte Kalender und Aufgaben mit dir in Heimtakt teilen. Die Einladung gilt 24&nbsp;Stunden.</p>
+    <p id="bad" class="bad" hidden data-de="Dieser Link ist unvollständig. Bitte um eine neue Einladung." data-en="This link is incomplete. Please ask for a new invitation.">Dieser Link ist unvollständig. Bitte um eine neue Einladung.</p>
+    <svg class="puls" viewBox="0 0 168 64" aria-hidden="true" focusable="false">
+      <rect x="0" y="30" width="16" height="34" rx="8"/>
+      <rect x="25" y="18" width="16" height="46" rx="8"/>
+      <rect x="50" y="36" width="16" height="28" rx="8"/>
+      <rect class="heute" x="75" y="4" width="16" height="60" rx="8"/>
+      <rect x="100" y="24" width="16" height="40" rx="8"/>
+      <rect x="125" y="40" width="16" height="24" rx="8"/>
+      <rect x="150" y="46" width="16" height="18" rx="8"/>
+    </svg>
+  </header>
+
+  <ol id="steps" class="steps">
+    <li>
+      <span class="n" aria-hidden="true">1</span>
+      <div>
+        <h2 data-de="Heimtakt installieren" data-en="Install Heimtakt">Heimtakt installieren</h2>
+        <p data-de="Kostenlos bei Google Play. Schon installiert? Dann weiter mit Schritt 2." data-en="Free on Google Play. Already installed? Go on with step 2.">Kostenlos bei Google Play. Schon installiert? Dann weiter mit Schritt 2.</p>
+      </div>
+    </li>
+    <li>
+      <span class="n" aria-hidden="true">2</span>
+      <div>
+        <h2 data-de="Link noch einmal antippen" data-en="Tap the link again">Link noch einmal antippen</h2>
+        <p data-de="Tippe wieder auf den Einladungslink oder hier auf „In Heimtakt öffnen“. Heimtakt fragt dich dann, ob du der Familie beitreten möchtest." data-en="Tap the invitation link again or “Open in Heimtakt” here. Heimtakt then asks whether you want to join the family.">Tippe wieder auf den Einladungslink oder hier auf „In Heimtakt öffnen“. Heimtakt fragt dich dann, ob du der Familie beitreten möchtest.</p>
+      </div>
+    </li>
+  </ol>
+
+  <div class="actions">
+    <a id="open" class="btn" href="#" hidden data-de="In Heimtakt öffnen" data-en="Open in Heimtakt">In Heimtakt öffnen</a>
+    <p id="hint" class="hint" hidden data-de="Öffne diesen Link auf deinem Android-Handy. Heimtakt gibt es nur für Android." data-en="Open this link on your Android phone. Heimtakt is only available for Android.">Öffne diesen Link auf deinem Android-Handy. Heimtakt gibt es nur für Android.</p>
+    <a id="store" class="btn alt" href="https://play.google.com/store/apps/details?id=com.seekingodyssee.heimtakt" data-de="Heimtakt installieren" data-en="Install Heimtakt">Heimtakt installieren</a>
+  </div>
+
+  <p id="privacy" class="privacy"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span data-de="Der Einladungscode bleibt auf deinem Gerät. Diese Seite schickt ihn nirgendwohin und setzt keine Cookies." data-en="The invitation code stays on your device. This page never sends it anywhere and sets no cookies.">Der Einladungscode bleibt auf deinem Gerät. Diese Seite schickt ihn nirgendwohin und setzt keine Cookies.</span></p>
+</main>
+
+<footer class="foot wrap">
+  <p class="sender"><span class="so-tile"><img src="./seekingodyssee-symbol.svg" width="24" height="24" alt=""></span><span data-de="von Seeking Odyssee" data-en="by Seeking Odyssee">von Seeking Odyssee</span></p>
+  <p class="links"><a href="https://seekingodyssee.github.io/impressum/" data-de="Impressum" data-en="Legal notice">Impressum</a><a href="https://seekingodyssee.github.io/datenschutz/#heimtakt" data-de="Datenschutz" data-en="Privacy">Datenschutz</a></p>
+</footer>
+<script type="module" src="./page.js"></script>
+</body>
+</html>
