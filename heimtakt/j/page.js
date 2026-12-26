@@ -1,4 +1,4 @@
-// Einladungsseite: Sprache (data-de/data-en, nur Elemente ohne Kind-Elemente) und Zustände.
+// Einladungsseite: Sprache (data-de, data-en, …, nur Elemente ohne Kind-Elemente) und Zustände.
 // Ohne gültiges Geheimnis Fehlerhinweis, auf Android „In Heimtakt öffnen“, sonst der Hinweis aufs Android-Handy.
 // Ohne JavaScript bleiben Schritte und „Heimtakt installieren“ sichtbar. Kein Speicher, keine Cookies.
 import { secretFrom, intentUrl, isAndroid, pickLang } from './link.js';
