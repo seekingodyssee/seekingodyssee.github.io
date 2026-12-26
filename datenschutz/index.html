@@ -208,6 +208,7 @@ a.marke { color: inherit; text-decoration: none; border-radius: var(--r-sm); }
 [data-theme="odyssee"] #hero-title.laeuft .bz { animation-name: funk; animation-duration: .7s; }
 @keyframes funk { 0% { opacity: 0; } 30% { opacity: 1; color: #F2B33D; } 45% { opacity: .3; } 60% { opacity: 1; } 100% { opacity: 1; } }
 
+[data-theme="odyssee"] .held { padding-bottom: 40px; margin-bottom: 16px; }
 [data-theme="odyssee"] .held::after { content: ""; position: absolute; left: 0; right: 0; bottom: 6px; height: 14px; background: var(--streifen);
   transform-origin: 0 50%; animation: streifen-ein 1.1s cubic-bezier(.2,.7,.2,1) .3s both; border-radius: 2px; }
 [data-theme="odyssee"] #lesebalken { height: 5px; background: var(--streifen); }
@@ -274,7 +275,7 @@ a.marke { color: inherit; text-decoration: none; border-radius: var(--r-sm); }
 
 
 [data-theme="heimtakt"] body { font-weight: 450; }
-[data-theme="heimtakt"] .held { margin-top: 20px; padding: 40px clamp(20px, 4vw, 48px) 36px; border-radius: 28px; color: var(--auf-buehne); overflow: hidden;
+[data-theme="heimtakt"] .held { margin: 20px 0 22px; padding: 40px clamp(20px, 4vw, 48px) 36px; border-radius: 28px; color: var(--auf-buehne); overflow: hidden;
   background: linear-gradient(155deg, var(--buehne) 0%, var(--buehne) 48%, var(--buehne-2) 100%); box-shadow: 0 26px 60px -30px rgba(10,63,60,.6); --c-ok: var(--heute); }
 [data-theme="heimtakt"] #hero-app, [data-theme="heimtakt"] .held .stand { color: var(--buehne-leise); }
 [data-theme="heimtakt"] #hero-title { color: var(--auf-buehne); text-transform: none; line-height: 1; margin: 10px 0 16px; }
@@ -345,7 +346,7 @@ a.marke { color: inherit; text-decoration: none; border-radius: var(--r-sm); }
 .reiter-inhalt { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .45s cubic-bezier(.2,.7,.2,1); }
 .reiter.offen .reiter-inhalt { grid-template-rows: 1fr; }
 .reiter-inhalt > div { overflow: hidden; min-height: 0; }
-.legal { padding: 2px 20px 22px; opacity: 0; transform: translateY(-6px); transition: opacity .35s ease .05s, transform .45s cubic-bezier(.2,.7,.2,1); }
+.legal { padding: 18px 20px 22px; opacity: 0; transform: translateY(-6px); transition: opacity .35s ease .05s, transform .45s cubic-bezier(.2,.7,.2,1); }
 .reiter.offen .legal { opacity: 1; transform: none; }
 .reiter:not(.offen) .legal { visibility: hidden; transition: opacity .2s, transform .2s, visibility 0s .45s; }
 
@@ -534,7 +535,7 @@ html { scroll-padding-top: 12px; scroll-padding-bottom: 104px; }
   
   [data-theme="odyssee"] .reiter-titel { font-family: var(--font-body); font-weight: 650; letter-spacing: 0; font-size: 1.02rem; }
   .reiter-kopf { gap: 12px; padding: 12px 14px; }
-  .legal { padding: 2px 16px 20px; }
+  .legal { padding: 16px 16px 20px; }
   .reiter-weiter { padding: 4px 16px 20px; gap: 8px; }
   .weiter-knopf { padding: 10px 12px; }
   .werkzeuge { gap: 4px; } .schalter { padding: 2px; }
